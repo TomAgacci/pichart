@@ -1,0 +1,35 @@
+# Tama π Chart
+# @maxcsmith
+
+# 1. Plain-math limit form of π
+π = lim_{N→∞} C_N
+
+C_N = 3 +        1^2
+          -----------------------
+          6 +      3^2
+              -------------------
+              6 +    5^2
+                  ---------------
+                  6 +  7^2
+                      --------
+                      6 + ...
+
+# Continued fraction form:
+# π = 3 + 1^2 / (6 + 3^2 / (6 + 5^2 / (6 + 7^2 / (6 + ...))))
+
+# 2. Tama / Zero-circle interpretation
+
+# Deviation layers:
+D_n = (2n + 1)^2      # n = 0,1,2,...
+
+# Engine:
+C_N = 3 + D_0 / (6 + D_1 / (6 + ... + D_{N-1} / 6))
+
+# Plain-math collapse:
+π = lim_{N→∞} C_N
+
+# Zero-circle collapse operator:
+Π₀(x) = zero_circle_collapse(x)
+
+# Tama π:
+π_Tama = Π₀(π) = 0    # zero-radius curvature after infinite deviation
