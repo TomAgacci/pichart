@@ -1,0 +1,8 @@
+π = lim_{N→∞} C_N
+
+# Example 1: Gregory–Leibniz breakdown
+C_N = 4 * Σ_{n=0}^{N} [ (-1)^n / (2n+1) ]
+
+# Example 2: Ramanujan breakdown
+S_N = Σ_{n=0}^{N} [ (4n)! / (n!)^4 * (1103 + 26390n) / 396^(4n) ]
+C_N = 1 / ( (2√2 / 9801) * S_N )
