@@ -1,1 +1,1 @@
-Creative Commons Attribution Open Source
+Licensed Under Creative Commons Attribution Open Source
